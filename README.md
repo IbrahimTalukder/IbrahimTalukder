@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there 👋, I'm Ibrahim Talukder
 
-<!--
-**IbrahimTalukder/IbrahimTalukder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a passionate **Full Stack Web Developer** with expertise in building scalable ERP systems and multi-vendor E-commerce platforms.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+- **Backend:** PHP, Laravel, MySQL
+- **Frontend:** React, Vue.js, JavaScript, jQuery, Bootstrap, CSS3, HTML5
+- **CMS:** WordPress
+- **Tools:** Git, GitHub, REST APIs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 Currently Working On
+- Advanced Multi-vendor E-commerce Project with automated commission logic.
+- Improving ERP solutions for better tracking and management.
+
+---
+
+### 📫 Connect with me:
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-ibrahim-talukder-02803b38a)
